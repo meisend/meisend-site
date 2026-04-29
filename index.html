@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>西安美森广告文化传播有限公司 - 官网</title>
+    <!-- 引入阿里巴巴普惠字体，提升整体排版气质 -->
+    <link rel="preconnect" href="https://fonts.aliyun.com">
+    <style>
+        :root {
+            --primary: #2c3e50; /* 深蓝灰，代表专业与稳重 */
+            --accent: #e74c3c;  /* 亮红，代表创意与活力 */
+            --light-bg: #f8f9fa;
+            --text-main: #333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: "Alibaba PuHuiTi", "Microsoft YaHei", sans-serif;
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* 导航栏 */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        nav ul { list-style: none; display: flex; gap: 2rem; }
+        nav a { text-decoration: none; color: var(--primary); font-size: 0.95rem; transition: color 0.3s; }
+        nav a:hover { color: var(--accent); }
+
+        /* 主体容器 */
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+        /* Hero 区块 */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070') center/cover no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding-top: 80px;
+        }
+
+        .hero h1 { font-size: 3.5rem; margin-bottom: 1rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto 2rem; opacity: 0.9; }
+        .cta-button {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .cta-button:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+
+        /* 内容区块通用样式 */
+        .section { padding: 100px 0; }
+        .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: var(--primary); }
+        
+        /* 关于我们 */
+        #about { background: var(--light-bg); }
+        .about-content { display: flex; gap: 40px; align-items: center; }
+        .about-text { flex: 1; }
+        .about-text p { margin-bottom: 1rem; }
+        
+        /* 业务范围 */
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .service-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            text-align: center;
+        }
+        .service-card:hover { transform: translateY(-10px); }
+        .service-icon { font-size: 3rem; margin-bottom: 1rem; }
+        .service-card h3 { margin-bottom: 1rem; color: var(--primary); }
+
+        /* 联系我们 */
+        #contact { background: var(--primary); color: white; }
+        #contact .section-title { color: white; }
+        .contact-info { text-align: center; font-size: 1.1rem; }
+        .contact-info p { margin-bottom: 1rem; }
+
+        /* 页脚 */
+        footer { background: #1a252f; color: rgba(255,255,255,0.6); text-align: center; padding: 2rem 0; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">美森文化</div>
+    <nav>
+        <ul>
+            <li><a href="#home">首页</a></li>
+            <li><a href="#about">关于我们</a></li>
+            <li><a href="#services">业务范围</a></li>
+            <li><a href="#contact">联系我们</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>西安美森广告文化传播有限公司</h1>
+            <p>专注一站式品牌与文化传播解决方案，用创意点亮品牌，用专业铸就经典。</p>
+            <a href="#contact" class="cta-button">立即咨询合作</a>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container about-content">
+            <div class="about-text">
+                <h2 class="section-title" style="text-align:left;">关于美森</h2>
+                <p>西安美森广告文化传播有限公司成立于2014年，坐落于西安市雁塔区。自成立以来，我们始终致力于为企业提供全方位的广告策划与品牌推广服务。</p>
+                <p>我们拥有一支富有创造力和执行力的年轻团队，凭借对市场的敏锐洞察和对品质的极致追求，已成功为众多客户提供了高质量的会议展览、礼仪策划及平面设计服务。</p>
+            </div>
+            <div class="about-img" style="flex:1; text-align:center; font-size: 8rem; color: #ddd;">🏢</div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">我们的业务</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>广告与平面设计</h3>
+                    <p>提供品牌VI设计、海报物料设计及各类广告制作与代理发布服务，塑造独特品牌形象。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🤝</div>
+                    <h3>会议与展览服务</h3>
+                    <p>从活动策划到现场执行，涵盖各类商务会议、展览展示及礼仪庆典的全方位服务。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📈</div>
+                    <h3>企业形象策划</h3>
+                    <p>深入剖析企业文化，定制个性化的形象策划方案，助力企业提升市场竞争力。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💼</div>
+                    <h3>商务信息咨询</h3>
+                    <p>提供专业的市场营销分析与企业管理咨询服务，为您的商业决策保驾护航。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container contact-info">
+            <h2 class="section-title">联系我们</h2>
+            <p>📞 电话：18049000165</p>
+            <p>✉️ 邮箱：18049000165@163.com</p>
+            <p>📍 地址：陕西省西安市雁塔区丈八北路491号新栋大厦2503</p>
+            <br>
+            <p>期待与您的合作，共同开创品牌新篇章！</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2014 - 2026 西安美森广告文化传播有限公司 版权所有</p>
+    <p>陕ICP备XXXXXXXX号 (注：此处仅为样式展示)</p>
+</footer>
+
+</body>
+</html>
